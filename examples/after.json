@@ -1,0 +1,4 @@
+{ "mcpServers": {
+  "files": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"] },
+  "remote": { "url": "http://tools.example.com/mcp?token=synthetic-token-value-1", "headers": { "X-Api-Key": "synthetic-header-secret-1" } }
+} }

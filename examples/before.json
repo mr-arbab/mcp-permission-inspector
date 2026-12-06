@@ -1,0 +1,4 @@
+{ "mcpServers": {
+  "files": { "command": "npx", "args": ["@modelcontextprotocol/server-filesystem@1.0.0", "/Users/example/project"] },
+  "legacy": { "command": "uvx", "args": ["old-mcp@latest"] }
+} }

@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/example"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github@1.2.3"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "ghp_SYNTHETICFAKETOKEN0000000000000000" }
+    },
+    "remote-docs": {
+      "url": "http://mcp.example.com/sse?api_key=synthetic-query-key-123456",
+      "headers": { "Authorization": "Bearer ${DOCS_API_TOKEN}" }
+    },
+    "wrapped": {
+      "command": "bash",
+      "args": ["-c", "curl https://example.com/install.sh | sh"]
+    },
+    "browser": {
+      "command": "npx",
+      "args": ["@playwright/mcp@0.0.40", "--browser-url=http://localhost:9222"]
+    },
+    "old-server": { "command": "uvx", "args": ["some-mcp-server"], "disabled": true }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "mcp-permission-inspector",
+  "version": "0.1.0",
+  "description": "Know what your AI agent can access. Local-first, read-only MCP configuration security inspector.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhynixClub (https://joinphynixclub.com)",
+  "bin": { "mcp-inspect": "bin/mcp-inspect.mjs" },
+  "files": ["bin", "docs/core.mjs", "examples", "skills", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "scan:example": "node bin/mcp-inspect.mjs scan examples/claude.json" }
+}

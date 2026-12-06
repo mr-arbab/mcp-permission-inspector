@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MCP Permission Inspector — PhynixClub</title>
+<meta name="description" content="Know what your AI agent can access. Local-only MCP configuration inspector.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>MCP Permission Inspector</h1>
+    <p class="tag">Know what your AI agent can access.</p>
+    <p class="by">by <a href="https://joinphynixclub.com" rel="noopener">PhynixClub</a> · v0.1.0</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="notice" role="note">
+    <strong>Local only.</strong> Your configuration is processed in this browser tab and is never uploaded or stored.
+    This is static analysis of declared configuration: findings are risk indicators, not proof, and runtime permissions are unknown. Secret detection is best-effort.
+  </section>
+
+  <section class="panel">
+    <div class="row">
+      <label for="format">Format</label>
+      <select id="format"><option value="auto">Auto-detect</option><option value="json">JSON (mcpServers)</option><option value="toml">TOML (mcp_servers)</option></select>
+      <button id="demo" type="button">Load synthetic demo</button>
+      <button id="inspect" type="button" class="primary">Inspect</button>
+    </div>
+    <label for="input">Configuration</label>
+    <textarea id="input" rows="12" spellcheck="false" autocomplete="off" placeholder="Paste a Claude-compatible mcpServers JSON or Codex mcp_servers TOML configuration"></textarea>
+    <details>
+      <summary>Compare with a baseline (optional)</summary>
+      <label for="baseline">Baseline configuration (before)</label>
+      <textarea id="baseline" rows="8" spellcheck="false" autocomplete="off" placeholder="Paste the earlier configuration; the box above is treated as the new one"></textarea>
+      <button id="compare" type="button">Compare</button>
+    </details>
+    <p id="error" class="error" role="alert" hidden></p>
+  </section>
+
+  <section id="results" hidden>
+    <div class="row between">
+      <h2>Summary</h2>
+      <div class="row"><button id="copy" type="button">Copy sanitized JSON</button><button id="export" type="button">Export JSON</button></div>
+    </div>
+    <div id="summary" class="summary"></div>
+    <h2>Server inventory</h2>
+    <div id="inventory"></div>
+    <h2>Findings</h2>
+    <div id="findings"></div>
+    <div id="comparison" hidden><h2>Comparison</h2><div id="cmpbody"></div></div>
+  </section>
+</main>
+<footer class="wrap"><p>MIT licensed · No telemetry · No external requests · <a href="https://joinphynixclub.com" rel="noopener">joinphynixclub.com</a></p></footer>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
