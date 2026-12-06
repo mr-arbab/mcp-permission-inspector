@@ -30,3 +30,7 @@ The user names a specific MCP configuration file or pastes one and asks what it 
 
 ## Output
 A short summary, a prioritized findings list, and recommended changes, ending with the limitations above.
+
+## Project links
+
+[Repository](https://github.com/mr-arbab/mcp-permission-inspector) · [Online inspector](https://mr-arbab.github.io/mcp-permission-inspector/) · [PhynixClub Explore resource](https://joinphynixclub.com/explore/p/53c6857a-6d02-48ec-a250-3da3a834ab5c)

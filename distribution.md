@@ -1,27 +1,6 @@
-# Distribution Checklist
+# Distribution
 
-Public URLs are intentionally not filled in. Record each real URL here only after it exists.
-
-## GitHub
-- [ ] Create the repository (name and owner decided at release time)
-- [ ] Push `main`; confirm `.gitignore` excludes `HANDOFF.md`
-- [ ] Set description: "Know what your AI agent can access." and topics: mcp, security, ai-agents, claude, codex
-- [ ] Confirm MIT license detected; tag `v0.1.0` and create a release
-
-## GitHub Pages
-- [ ] Settings → Pages → deploy from branch `main`, folder `/docs`
-- [ ] Open the published page; run the synthetic demo, inspect, compare, copy, export
-- [ ] Confirm no console errors or blocked-by-CSP requests (browser verification still pending)
-
-## skills.sh
-- [ ] Confirm submission requirements at release time (not assumed here)
-- [ ] Submit `skills/mcp-permission-inspector/SKILL.md`; verify frontmatter and word count (≤350)
-
-## PhynixClub Explore
-- [ ] Publish `publication.md` as an Explore article
-- [ ] Link the live tool and repository once they exist
-
-## Sitemap and RSS
-- [ ] Add the Explore article URL to the PhynixClub sitemap
-- [ ] Add the article to the RSS feed
-- [ ] Validate both after deploy
+- [GitHub repository](https://github.com/mr-arbab/mcp-permission-inspector) publishes the product on `main`. The private handoff is excluded from Git history.
+- [Online inspector](https://mr-arbab.github.io/mcp-permission-inspector/) is served by GitHub Pages from `main:/docs`. The published HTML and browser module match the release.
+- The [Agent Skill](https://github.com/mr-arbab/mcp-permission-inspector/blob/main/skills/mcp-permission-inspector/SKILL.md) is public and discoverable on [skills.sh](https://skills.sh/mr-arbab/mcp-permission-inspector/mcp-permission-inspector). Discovery was checked without an installation.
+- The [PhynixClub Explore resource](https://joinphynixclub.com/explore/p/53c6857a-6d02-48ec-a250-3da3a834ab5c) is publicly accessible and appears in the [sitemap](https://joinphynixclub.com/sitemap.xml) and [RSS feed](https://joinphynixclub.com/rss.xml).
